@@ -1,6 +1,6 @@
 # Workflows del curso
 
-Versión provisional 02.00. Sustituye a la 01.00 y coincide con la carta descriptiva 27-2 v2.
+Versión provisional 02.00. Sustituye a la 01.00
 
 **Qué cambió**
 
