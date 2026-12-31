@@ -232,6 +232,4 @@ flowchart TB
     class P1,P2,P3,P4 grupo
 ```
 
-Para mover el recuadro amarillo, cambiar `:::aqui` por `:::app` en la app terminada y `:::app` por `:::aqui` en la nueva.
-
 *Material creado con Claude con supervisión y revisión del docente.*
